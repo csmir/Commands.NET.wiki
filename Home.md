@@ -27,6 +27,6 @@ All about handling command results and treating custom return types.
 
 Customize your modules and contexts to scale up your applications, or simply to reduce code repetition.
 
-### 💉 [[Mastering Dependency Injection||Dependency-Injection]]
+### 💉 [[Mastering Dependency Injection|Dependency-Injection]]
 
 Learning all there is to know about dependency injection in .NET and how it benefits Commands.NET. 
