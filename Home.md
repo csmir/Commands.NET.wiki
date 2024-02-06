@@ -19,7 +19,7 @@ Define your own pre-execution checks to ensure commands will only run when they 
 
 Create custom conversion for changing raw input into types.
 
-### 🔍 [[Dealing with Post-Execution]]
+### 🔍 [[Dealing with Post-Execution|Results]]
 
 All about handling command results and treating custom return types.
 
